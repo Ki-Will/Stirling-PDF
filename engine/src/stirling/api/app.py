@@ -36,6 +36,8 @@ from stirling.contracts import HealthResponse
 from stirling.documents import DocumentService
 from stirling.services import build_runtime, setup_posthog_tracking
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
